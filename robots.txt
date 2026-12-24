@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tonuanar.github.io/wangwangzhan/sitemap.xml
